@@ -3,9 +3,10 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "io.github.durai_web.twa",
+      "package_name": "io.github.durai_web.medvault",
       "sha256_cert_fingerprints": [
-        "B8:77:F6:D5:00:7D:36:E6:50:E2:11:7A:E1:E3:9D:48:93:7B:FE:7D:75:6E:32:57:89:31:99:49:51:57:F6:F2"
+        "EA:66:9F:B7:26:56:EA:52:8F:70:9B:64:5A:25:D5:F9:01:E8:88:E3:6E:A3:B9:35:AE:C1:B1:4F:E7:DC:35:A7",
+        "5A:76:B3:67:79:35:C8:D2:D4:16:63:FB:2E:CF:85:D8:C0:8D:4F:8B:D2:89:93:C6:94:BA:55:95:6F:D8:54:21"
       ]
     }
   },
@@ -13,9 +14,9 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "io.github.durai_web.medvault",
+      "package_name": "io.github.durai_web.twa",
       "sha256_cert_fingerprints": [
-        "5A:76:B3:67:79:35:C8:D2:D4:16:63:FB:2E:CF:85:D8:C0:8D:4F:8B:D2:89:93:C6:94:BA:55:95:6F:D8:54:21"
+        "B8:77:F6:D5:00:7D:36:E6:50:E2:11:7A:E1:E3:9D:48:93:7B:FE:7D:75:6E:32:57:89:31:99:49:51:57:F6:F2"
       ]
     }
   }
